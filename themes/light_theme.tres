@@ -1,0 +1,23 @@
+[gd_resource type="Theme" load_steps=3 format=3 uid="uid://dx0qvmtkx32em"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7tebe"]
+bg_color = Color(1, 1, 0, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(1, 0.6666667, 0.6666667, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_k48q0"]
+bg_color = Color(1, 1, 0, 1)
+border_width_left = 10
+border_width_top = 10
+border_width_right = 10
+border_width_bottom = 10
+border_color = Color(1, 0.6666667, 0.6666667, 1)
+
+[resource]
+Button/colors/font_color = Color(0, 0, 0, 1)
+Button/styles/normal = SubResource("StyleBoxFlat_7tebe")
+CheckBox/colors/font_color = Color(1, 0, 0, 1)
+CheckBox/styles/normal = SubResource("StyleBoxFlat_k48q0")

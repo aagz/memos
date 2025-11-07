@@ -1,0 +1,45 @@
+[gd_scene load_steps=6 format=3 uid="uid://djg6d4dilsjan"]
+
+[ext_resource type="Script" uid="uid://bqpaxu5k6tnmx" path="res://main.gd" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://dvef5alasgovq" path="res://screens/screen_main.tscn" id="2_1bvp3"]
+[ext_resource type="Theme" uid="uid://dx0qvmtkx32em" path="res://themes/light_theme.tres" id="2_lquwl"]
+[ext_resource type="PackedScene" uid="uid://b4p5lxg0cu6ok" path="res://screens/screen_subject.tscn" id="3_lquwl"]
+[ext_resource type="PackedScene" uid="uid://bkxib718pbop2" path="res://screens/screen_game.tscn" id="4_7mycd"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_ig7tw")
+
+[node name="TopBar" type="CanvasLayer" parent="."]
+
+[node name="BackButton" type="Button" parent="TopBar"]
+offset_left = 18.0
+offset_top = 6.0
+offset_right = 126.0
+offset_bottom = 70.0
+theme = ExtResource("2_lquwl")
+text = "Назад"
+
+[node name="Logo" type="TextureRect" parent="TopBar"]
+offset_left = 377.0
+offset_right = 417.0
+offset_bottom = 40.0
+
+[node name="ProgressBar" type="ProgressBar" parent="TopBar"]
+anchors_preset = -1
+anchor_right = 0.011000001
+anchor_bottom = 0.009000001
+offset_left = 140.0
+offset_top = 10.0
+offset_right = 622.08
+offset_bottom = 25.48
+
+[node name="BottomBar" type="CanvasLayer" parent="."]
+
+[node name="ContentLayer" type="Node2D" parent="."]
+
+[node name="ScreenMain" parent="ContentLayer" instance=ExtResource("2_1bvp3")]
+script = null
+
+[node name="ScreenSubject" parent="ContentLayer" instance=ExtResource("3_lquwl")]
+
+[node name="ScreenGame" parent="ContentLayer" instance=ExtResource("4_7mycd")]
