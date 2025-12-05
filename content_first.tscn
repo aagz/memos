@@ -1,0 +1,50 @@
+[gd_scene load_steps=3 format=3 uid="uid://6467lpm5m044"]
+
+[ext_resource type="Script" uid="uid://d3ju0wn1h7npf" path="res://content_first.gd" id="1_bbcgg"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_bnk3u"]
+font_size = 48
+font_color = Color(0, 0, 0, 1)
+
+[node name="Content" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_stretch_ratio = 1.75
+script = ExtResource("1_bbcgg")
+
+[node name="Content_Row_1" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.3
+metadata/_edit_use_anchors_ = true
+
+[node name="TranslateWordLabel" type="Label" parent="Content_Row_1"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 3
+text = "Empty Text"
+label_settings = SubResource("LabelSettings_bnk3u")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Content_Row_1"]
+layout_mode = 2
+
+[node name="Content_Row_2" type="VBoxContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Buttons_Row1" type="HBoxContainer" parent="Content_Row_2"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 2
+theme_override_constants/separation = 15
+
+[node name="Buttons_Row2" type="HBoxContainer" parent="Content_Row_2"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 2
+theme_override_constants/separation = 15

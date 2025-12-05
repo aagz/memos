@@ -11,14 +11,18 @@ config_version=5
 [application]
 
 config/name="Memos"
-run/main_scene="res://main.tscn"
+run/main_scene="uid://djg6d4dilsjan"
 config/features=PackedStringArray("4.5", "Forward Plus")
-config/icon="res://icon.svg"
 
 [display]
 
 window/size/viewport_width=720
 window/size/viewport_height=1280
+window/stretch/mode="canvas_items"
+
+[editor]
+
+version_control/autoload_on_startup=true
 
 [editor_plugins]
 
@@ -33,4 +37,5 @@ click_ready_button={
 
 [rendering]
 
+renderer/rendering_method="mobile"
 textures/vram_compression/import_etc2_astc=true
